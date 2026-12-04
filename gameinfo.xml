@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./VolkyXwTf.sh</path>
+    <name>VolkyXwTf</name>
+    <desc>OpenXvT reimplementation running Star Wars: X-Wing vs. TIE Fighter (1997, base game, no Balance of Power), native aarch64 Vulkan port. No game data included.</desc>
+    <releasedate>19970430T000000</releasedate>
+    <developer>elyosh (OpenXvT)</developer>
+    <publisher>LucasArts</publisher>
+    <genre>Simulation</genre>
+  </game>
+</gameList>

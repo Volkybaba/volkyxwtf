@@ -1,0 +1,30 @@
+# volkyXvTf gamepad profile
+# Menus (concourse): left+right analog = mouse cursor, A = left click, B = right click
+# Flight: SDL controller (config.yaml) + these keys
+a = mouse_left
+b = mouse_right
+x = space
+y = enter
+start = enter
+select = escape
+l1 = q
+r1 = e
+l2 = tab
+r2 = backspace
+l3 = enter
+r3 = escape
+dpad_up = up
+dpad_down = down
+dpad_left = left
+dpad_right = right
+left_analog_up = mouse_movement_up
+left_analog_down = mouse_movement_down
+left_analog_left = mouse_movement_left
+left_analog_right = mouse_movement_right
+right_analog_up = mouse_movement_up
+right_analog_down = mouse_movement_down
+right_analog_left = mouse_movement_left
+right_analog_right = mouse_movement_right
+mouse_scale = 8192
+mouse_delay = 16
+deadzone = 8500

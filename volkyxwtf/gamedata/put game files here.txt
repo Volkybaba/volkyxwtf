@@ -1,0 +1,24 @@
+Put your X-Wing vs. TIE Fighter game files HERE
+=================================================
+
+Put your own X-Wing vs. TIE Fighter BASE GAME data in this folder:
+- 1997 base game (NO Balance of Power folder)
+
+The following must be DIRECTLY inside this folder:
+  strings.txt, fronttxt.txt, and the other .txt files
+  combat/  (16 .tie mission files)
+  train/   (.tie training files)
+  melee/   (.tie melee files)
+  tourn/   (.tie tournament files)
+  frontres/
+  MUSIC/   (OGG Vorbis, STEREO 44100 Hz, TrackNN.ogg)
+  SFX/
+
+The launcher points the engine at this folder (--game-data) and
+sets up the pilot, fronttxt fix, CAMPAIGN folder and mission lists
+on first run. Game data is NOT included in this port - you must
+supply your own legally owned copy. This file is only a placeholder;
+you may delete it.
+
+Note: the Balance of Power expansion is a SEPARATE port (volkyxvtbop).
+Do not put BalanceOfPower data here.
